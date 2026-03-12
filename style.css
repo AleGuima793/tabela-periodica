@@ -1,0 +1,28 @@
+td{
+
+    width: 5%;
+    height: 8vh;
+}
+table{
+    width: 100%;
+}
+h2{
+    margin: 0;
+}
+.elementoverde{border: solid; background-color: forestgreen;}
+.elementoazulescuro{border: solid; background-color:blue;}
+.elementolaranja{border: solid; background-color: chocolate;}
+.elementoamarelo{border: solid; background-color:gold;}
+.elementoverdemarinho{border: solid; background-color:lawngreen;}
+.elementoazulclaro{border: solid; background-color:cornflowerblue;}
+.elementoazulcinza{border: solid; background-color:rgb(113, 132, 168);}
+.elementoroxo{border: solid; background-color:rgb(125, 61, 177);}
+.elementorosa{border: solid; background-color:rgb(255, 80, 232);}
+.quadrado{width: 20px;height: 20px; margin-left: auto;}
+.quadrado{width: 20px;height: 20px; margin-left: auto;}
+.quadrado{width: 20px;height: 20px; margin-left: auto;}
+.quadrado{width: 20px;height: 20px; margin-left: auto;}
+.quadrado{width: 20px;height: 20px; margin-left: auto;}
+.quadrado{width: 20px;height: 20px; margin-left: auto;}
+.quadrado{width: 20px;height: 20px; margin-left: auto;}
+.quadrado{width: 20px;height: 20px; margin-left: auto;}
